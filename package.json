@@ -1,0 +1,10 @@
+{
+  "name": "gnitc-r22-exam-portal",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:frontend": "cd frontend && npm install",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm install && npm run build"
+  }
+}
